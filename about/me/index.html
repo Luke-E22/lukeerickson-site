@@ -348,6 +348,8 @@ picture{display:contents;}
 .footer__nav a:hover{color:var(--text-primary);}
 .footer__copy{font-size:13px;color:var(--text-muted);}
 .footer__meta{display:flex;align-items:center;gap:16px;flex-wrap:wrap;}
+.footer__credit a{color:inherit;text-decoration:underline;text-underline-offset:2px;}
+.footer__credit a:hover{color:var(--text-secondary);}
 .motion-toggle{background:none;border:0;cursor:pointer;font-family:var(--font-sans);font-size:12.5px;color:var(--text-muted);display:inline-flex;align-items:center;gap:6px;padding:4px 0;}
 .motion-toggle:hover{color:var(--text-secondary);}
 
@@ -1009,6 +1011,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
         <div class="footer__meta">
           <button class="motion-toggle" id="motionToggle" type="button" aria-label="Motion: full, change motion level">Motion: full</button>
           <span class="footer__copy">© <span id="year">2026</span> Luke Erickson</span>
+          <span class="footer__copy footer__credit">Website by <a href="https://lukeerickson.com/">Luke Erickson</a> via <a href="https://thewebsitegrant.com" target="_blank" rel="noopener">The Website Grant</a></span>
         </div>
       </div>
     </div>
