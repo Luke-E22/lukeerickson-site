@@ -146,6 +146,9 @@ a{color:var(--link);text-decoration:none;}
 .ds-display{font-family:var(--font-display);font-weight:var(--fw-display);line-height:var(--lh-display);letter-spacing:var(--ls-display);color:var(--text-primary);margin:0;}
 .ds-eyebrow{font-family:var(--font-sans);font-weight:var(--fw-semibold);font-size:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--accent-blue-ink);display:inline-flex;align-items:center;gap:.7em;}
 .ds-eyebrow--line::before{content:"";width:2rem;height:1px;background:currentColor;opacity:.6;flex:none;}
+/* Numbered section label: number, rule, label (homepage sections) */
+.ds-eyebrow__num{display:inline-flex;align-items:center;gap:.7em;font-variant-numeric:tabular-nums;}
+.ds-eyebrow__num::after{content:"";width:2rem;height:1px;background:currentColor;opacity:.6;flex:none;}
 .ds-prose{font-size:var(--text-body-lg);line-height:var(--lh-relaxed);color:var(--text-secondary);}
 .ds-prose p{margin:0;}
 .ds-prose p+p{margin-top:1.05em;}
@@ -755,7 +758,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
 
   <header class="site-header" id="siteHeader">
     <div class="site-header__inner">
-      <a class="ds-wordmark" href="/" aria-label="Luke Erickson — home">
+      <a class="ds-wordmark" href="/" aria-label="Luke Erickson, home">
         <svg class="ds-wordmark__mark ds-monogram" viewBox="0 0 120 120" width="32" height="32" role="img" aria-label="LE monogram">
           <g class="le-e"><rect x="50" y="14" width="20" height="62"/><rect x="50" y="14" width="56" height="18"/><rect x="50" y="37" width="40" height="16"/><rect x="50" y="58" width="56" height="18"/></g>
           <g class="le-l"><rect x="18" y="14" width="24" height="92"/><rect x="18" y="84" width="88" height="22"/></g>
@@ -790,18 +793,18 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
         <div class="ds-prose" style="max-width:62ch">
           <p>I&rsquo;m the youngest board member in the history of the New West Symphony, where I chaired the America 250 Taskforce and produced the first symphony concert ever held at the Ronald Reagan Presidential Library. None of that started with a board seat. It started with showing up. Here is the honest path.</p>
 
-<h2 class="ds-display" style="font-size:var(--text-h3);margin:34px 0 10px">Boards want what you have &mdash; most 20-somethings just never show up</h2>
+<h2 class="ds-display" style="font-size:var(--text-h3);margin:34px 0 10px">Boards want what you have. Most 20-somethings just never show up</h2>
           <p>Nonprofit boards skew decades older than you, and most of them know it. What a serious organization gains from someone in their 20s is concrete: fundraising energy, a network their current table doesn&rsquo;t reach, fluency with the tools they keep hiring consultants for, and a succession answer. You are not asking for charity when you pursue a seat. You&rsquo;re offering scarce supply.</p>
 <h2 class="ds-display" style="font-size:var(--text-h3);margin:34px 0 10px">Show up before you ask</h2>
-          <p>I didn&rsquo;t cold-email my way onto a board. I showed up &mdash; to performances, to community events, as a supporter first. Organizations elect people they&rsquo;ve already seen act like members. Pick an organization whose mission you&rsquo;d serve for free (because you will be), then spend months being visibly useful: attend, volunteer, buy the tickets, bring friends. The seat conversation starts itself.</p>
+          <p>I didn&rsquo;t cold-email my way onto a board. I showed up to performances, to community events, as a supporter first. Organizations elect people they&rsquo;ve already seen act like members. Pick an organization whose mission you&rsquo;d serve for free (because you will be), then spend months being visibly useful: attend, volunteer, buy the tickets, bring friends. The seat conversation starts itself.</p>
 <h2 class="ds-display" style="font-size:var(--text-h3);margin:34px 0 10px">Bring a skill, not a title</h2>
-          <p>In your 20s you can&rsquo;t offer a resume full of directorships. Offer a capability instead. Mine was sales &mdash; ten years of pipeline and asking people for money without flinching, which in nonprofit language is called development, and every board on earth needs more of it. Maybe yours is marketing, events, finance, or simply the willingness to do the unglamorous work between meetings. Name your skill out loud when the conversation comes; &ldquo;I can help you raise money&rdquo; opens doors that &ldquo;I&rsquo;m passionate about the arts&rdquo; cannot.</p>
+          <p>In your 20s you can&rsquo;t offer a resume full of directorships. Offer a capability instead. Mine was sales: ten years of pipeline and asking people for money without flinching, which in nonprofit language is called development, and every board on earth needs more of it. Maybe yours is marketing, events, finance, or simply the willingness to do the unglamorous work between meetings. Name your skill out loud when the conversation comes; &ldquo;I can help you raise money&rdquo; opens doors that &ldquo;I&rsquo;m passionate about the arts&rdquo; cannot.</p>
 <h2 class="ds-display" style="font-size:var(--text-h3);margin:34px 0 10px">Understand what you&rsquo;re signing up for</h2>
-          <p>Real board service is a job: meetings, committees, and at most organizations an expectation that you give and help raise money every year. Ask about all of it before you say yes &mdash; time, dollars, committees &mdash; and only join if you can honestly deliver. A 20-something who over-delivers on a board becomes the story people tell; one who ghosts becomes the reason they don&rsquo;t appoint another.</p>
+          <p>Real board service is a job: meetings, committees, and at most organizations an expectation that you give and help raise money every year. Ask about all of it before you say yes (time, dollars, committees) and only join if you can honestly deliver. A 20-something who over-delivers on a board becomes the story people tell; one who ghosts becomes the reason they don&rsquo;t appoint another.</p>
 <h2 class="ds-display" style="font-size:var(--text-h3);margin:34px 0 10px">Then take the big swing</h2>
-          <p>Being the youngest person at the table only matters if you don&rsquo;t act like it. When our America 250 moment came, I raised my hand to chair the taskforce &mdash; and it ended with producing the first symphony concert ever held at the Ronald Reagan Presidential Library. The seat gets you into the room. The swing is what the room remembers.</p>
+          <p>Being the youngest person at the table only matters if you don&rsquo;t act like it. When our America 250 moment came, I raised my hand to chair the taskforce, and it ended with producing the first symphony concert ever held at the Ronald Reagan Presidential Library. The seat gets you into the room. The swing is what the room remembers.</p>
 <h2 class="ds-display" style="font-size:var(--text-h3);margin:34px 0 10px">Where to start in your own city</h2>
-          <p>Arts organizations, service clubs, and civic nonprofits are the honest entry points &mdash; they run on volunteers and reward people who show up. That&rsquo;s how it worked for me with two board seats and a service club: the symphony; the Rotary Club of Ventura, which named me Rookie Rotarian of the Year; and most recently the Serra Cross Conservancy, where I joined the board of directors in 2026 and took on the website and wedding-booking modernization &mdash; the skill I brought was the reason for the seat. Pick the room, show up early and often, and bring the skill. The rest follows.</p>
+          <p>Arts organizations, service clubs, and civic nonprofits are the honest entry points. They run on volunteers and reward people who show up. That&rsquo;s how it worked for me with two board seats and a service club: the symphony; the Rotary Club of Ventura, which named me Rookie Rotarian of the Year; and most recently the Serra Cross Conservancy, where I joined the board of directors in 2026 and took on the website and wedding-booking modernization. The skill I brought was the reason for the seat. Pick the room, show up early and often, and bring the skill. The rest follows.</p>
 
         </div>
         <div class="story__cta ds-card ds-card--glass page-cta">
@@ -823,7 +826,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
   <footer class="footer">
     <div class="container">
       <div class="footer__row">
-        <a class="ds-wordmark" href="/" aria-label="Luke Erickson — home">
+        <a class="ds-wordmark" href="/" aria-label="Luke Erickson, home">
         <svg class="ds-wordmark__mark ds-monogram" viewBox="0 0 120 120" width="32" height="32" role="img" aria-label="LE monogram">
           <g class="le-e"><rect x="50" y="14" width="20" height="62"/><rect x="50" y="14" width="56" height="18"/><rect x="50" y="37" width="40" height="16"/><rect x="50" y="58" width="56" height="18"/></g>
           <g class="le-l"><rect x="18" y="14" width="24" height="92"/><rect x="18" y="84" width="88" height="22"/></g>

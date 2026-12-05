@@ -146,6 +146,9 @@ a{color:var(--link);text-decoration:none;}
 .ds-display{font-family:var(--font-display);font-weight:var(--fw-display);line-height:var(--lh-display);letter-spacing:var(--ls-display);color:var(--text-primary);margin:0;}
 .ds-eyebrow{font-family:var(--font-sans);font-weight:var(--fw-semibold);font-size:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--accent-blue-ink);display:inline-flex;align-items:center;gap:.7em;}
 .ds-eyebrow--line::before{content:"";width:2rem;height:1px;background:currentColor;opacity:.6;flex:none;}
+/* Numbered section label: number, rule, label (homepage sections) */
+.ds-eyebrow__num{display:inline-flex;align-items:center;gap:.7em;font-variant-numeric:tabular-nums;}
+.ds-eyebrow__num::after{content:"";width:2rem;height:1px;background:currentColor;opacity:.6;flex:none;}
 .ds-prose{font-size:var(--text-body-lg);line-height:var(--lh-relaxed);color:var(--text-secondary);}
 .ds-prose p{margin:0;}
 .ds-prose p+p{margin-top:1.05em;}
@@ -715,7 +718,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
       "@type": "WebPage",
       "@id": "https://lukeerickson.com/press/",
       "url": "https://lukeerickson.com/press/",
-      "name": "Luke Erickson — Press & Media Kit",
+      "name": "Luke Erickson | Press & Media Kit",
       "about": { "@id": "https://lukeerickson.com/#luke" },
       "breadcrumb": { "@id": "https://lukeerickson.com/press/#breadcrumb" }
     },
@@ -755,7 +758,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
 
   <header class="site-header" id="siteHeader">
     <div class="site-header__inner">
-      <a class="ds-wordmark" href="/" aria-label="Luke Erickson — home">
+      <a class="ds-wordmark" href="/" aria-label="Luke Erickson, home">
         <svg class="ds-wordmark__mark ds-monogram" viewBox="0 0 120 120" width="32" height="32" role="img" aria-label="LE monogram">
           <g class="le-e"><rect x="50" y="14" width="20" height="62"/><rect x="50" y="14" width="56" height="18"/><rect x="50" y="37" width="40" height="16"/><rect x="50" y="58" width="56" height="18"/></g>
           <g class="le-l"><rect x="18" y="14" width="24" height="92"/><rect x="18" y="84" width="88" height="22"/></g>
@@ -792,18 +795,18 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
         <h2 class="ds-display" style="font-size:var(--text-display-md);margin:52px 0 18px">Boilerplate bios</h2>
         <div class="kit-stack">
             <div class="ds-card kit-card bio-card">
-              <h3 class="kit-label">Short — about 50 words</h3>
+              <h3 class="kit-label">Short, about 50 words</h3>
               <div class="bio-card__text" id="bio-50"><p>Luke Erickson is the founder, chairman and executive director of Startup Ventura, a 501(c)(3) tech accelerator built to keep Ventura County&rsquo;s most ambitious builders growing companies locally instead of leaving for San Francisco or Los Angeles. A ten-year sales and go-to-market operator, he previously built and exited the creator-economy fintech One Tap.</p></div>
               <button class="ds-btn ds-btn--secondary ds-btn--sm copy-btn" type="button" data-copy="#bio-50">Copy</button>
             </div>
             <div class="ds-card kit-card bio-card">
-              <h3 class="kit-label">Medium — about 115 words</h3>
-              <div class="bio-card__text" id="bio-100"><p>Luke Erickson is the founder, chairman and executive director of Startup Ventura, a 501(c)(3) tech accelerator built on a simple conviction: Ventura County raises ambitious, talented people, then loses them to bigger startup hubs because there was nowhere local to build. Startup Ventura gives founders mentorship, capital connections, and community &mdash; keeping the talent, the companies, and the jobs home. Under his leadership, the organization secured a founding investment from the City of Ventura and earned Candid&rsquo;s Platinum Seal of Transparency. A ten-year sales and go-to-market operator, Erickson built and exited the creator-economy fintech One Tap and led business development at Popl. He serves on the New West Symphony board and mentors students at CSU Channel Islands.</p></div>
+              <h3 class="kit-label">Medium, about 115 words</h3>
+              <div class="bio-card__text" id="bio-100"><p>Luke Erickson is the founder, chairman and executive director of Startup Ventura, a 501(c)(3) tech accelerator built on a simple conviction: Ventura County raises ambitious, talented people, then loses them to bigger startup hubs because there was nowhere local to build. Startup Ventura gives founders mentorship, capital connections, and community, keeping the talent, the companies, and the jobs home. Under his leadership, the organization secured a founding investment from the City of Ventura and earned Candid&rsquo;s Platinum Seal of Transparency. A ten-year sales and go-to-market operator, Erickson built and exited the creator-economy fintech One Tap and led business development at Popl. He serves on the New West Symphony board and mentors students at CSU Channel Islands.</p></div>
               <button class="ds-btn ds-btn--secondary ds-btn--sm copy-btn" type="button" data-copy="#bio-100">Copy</button>
             </div>
             <div class="ds-card kit-card bio-card">
-              <h3 class="kit-label">Long — about 285 words</h3>
-              <div class="bio-card__text" id="bio-200"><p>Luke Erickson is the founder, chairman and executive director of Startup Ventura, a 501(c)(3) tech accelerator serving Ventura County, California. He founded the organization after watching a problem play out for years: the county raises ambitious, talented people, educates them at strong local universities, and then loses them to larger startup hubs because there was nowhere local to build &mdash; a gap even high-growth local companies like the logistics startup Curri have felt in the hunt for talent. Startup Ventura&rsquo;s answer is mentorship, capital connections, and community that give founders a reason to stay: keep the talent, build the companies, and let jobs and investment follow.</p><p>Under his leadership, Startup Ventura earned its 501(c)(3) status, secured a founding investment from the City of Ventura, and was awarded Candid&rsquo;s Platinum Seal of Transparency &mdash; the highest level, held by fewer than one percent of U.S. nonprofits. Its first annual benefit drew 75 supporters and raised funds toward an inaugural cohort of founders launching in the first quarter of 2027.</p><p>Erickson&rsquo;s conviction comes from doing the work: he built and exited the creator-economy fintech One Tap and led the business development team at Popl, generating more than $14 million in career sales pipeline across ten years of carrying a quota. He is the youngest-ever board member of the New West Symphony &mdash; where he produced the first symphony concert held at the Ronald Reagan Presidential Library &mdash; serves on the board of directors of the Serra Cross Conservancy, steward of Ventura&rsquo;s Serra Cross Park, mentors students at CSU Channel Islands, and works closely with the region&rsquo;s civic and economic development organizations. Raised in Hudson, Wisconsin, and a former collegiate lacrosse player, he brings the same competitive discipline to building institutions that last.</p></div>
+              <h3 class="kit-label">Long, about 285 words</h3>
+              <div class="bio-card__text" id="bio-200"><p>Luke Erickson is the founder, chairman and executive director of Startup Ventura, a 501(c)(3) tech accelerator serving Ventura County, California. He founded the organization after watching a problem play out for years: the county raises ambitious, talented people, educates them at strong local universities, and then loses them to larger startup hubs because there was nowhere local to build, a gap even high-growth local companies like the logistics startup Curri have felt in the hunt for talent. Startup Ventura&rsquo;s answer is mentorship, capital connections, and community that give founders a reason to stay: keep the talent, build the companies, and let jobs and investment follow.</p><p>Under his leadership, Startup Ventura earned its 501(c)(3) status, secured a founding investment from the City of Ventura, and was awarded Candid&rsquo;s Platinum Seal of Transparency, the highest level, held by fewer than one percent of U.S. nonprofits. Its first annual benefit drew 75 supporters and raised funds toward an inaugural 12-week cohort of founders launching in the first quarter of 2027.</p><p>Erickson&rsquo;s conviction comes from doing the work: he built and exited the creator-economy fintech One Tap and led the business development team at Popl, generating more than $14 million in career sales pipeline across ten years of carrying a quota. He is the youngest-ever board member of the New West Symphony (where he produced the first symphony concert held at the Ronald Reagan Presidential Library), serves on the board of directors of the Serra Cross Conservancy, steward of Ventura&rsquo;s Serra Cross Park, mentors students at CSU Channel Islands, and works closely with the region&rsquo;s civic and economic development organizations. Raised in Hudson, Wisconsin, and a former collegiate lacrosse player, he brings the same competitive discipline to building institutions that last.</p></div>
               <button class="ds-btn ds-btn--secondary ds-btn--sm copy-btn" type="button" data-copy="#bio-200">Copy</button>
             </div>
         </div>
@@ -813,7 +816,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
         <p class="ds-prose" style="max-width:54ch;margin-bottom:18px">Cleared for print, attributed to Luke Erickson.</p>
         <div class="ds-card kit-card bio-card">
           <div class="bio-card__text" id="quote-1"><p>&ldquo;After I exited my first business, I made a conscious decision that I was going to have an outsized impact on this city and county, and turn it into a place that ambitious, innovative people want to call home. That is the whole reason Startup Ventura exists. We are just getting started.&rdquo;</p></div>
-          <p style="margin:10px 0 0;font-size:var(--text-caption);color:var(--text-muted)">&mdash; Luke Erickson, chairman and executive director, Startup Ventura</p>
+          <p style="margin:10px 0 0;font-size:var(--text-caption);color:var(--text-muted)">Luke Erickson, chairman and executive director, Startup Ventura</p>
           <button class="ds-btn ds-btn--secondary ds-btn--sm copy-btn" type="button" data-copy="#quote-1">Copy</button>
         </div>
 
@@ -837,25 +840,25 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
           <ul class="facts">
             <li><b>Name</b> Luke Erickson</li>
             <li><b>Title</b> Chairman and Executive Director, Startup Ventura</li>
-            <li><b>Organization</b> Startup Ventura &mdash; a 501(c)(3) tech accelerator serving Ventura County, California &middot; <a class="ds-link" href="https://startupventura.com" target="_blank" rel="noopener">startupventura.com</a></li>
+            <li><b>Organization</b> Startup Ventura, a 501(c)(3) tech accelerator serving Ventura County, California &middot; <a class="ds-link" href="https://startupventura.com" target="_blank" rel="noopener">startupventura.com</a></li>
             <li><b>Based in</b> Ventura, California</li>
             <li><b>From</b> Hudson, Wisconsin</li>
             <li><b>Born</b> July 22, 2000</li>
-            <li><b>Education</b> Business Management &mdash; University of Utah</li>
+            <li><b>Education</b> Business Management, University of Utah</li>
             <li><b>Boards &amp; service</b> Serra Cross Conservancy (board of directors; steward of Serra Cross Park, Ventura) &middot; New West Symphony (youngest-ever board member; chair, America 250 Taskforce) &middot; Rotary Club of Ventura (Rookie Rotarian of the Year)</li>
-            <li><b>Speaks on</b> Startup ecosystems in mid-size cities &middot; go-to-market &middot; in-person selling &middot; event marketing &middot; breaking into tech &mdash; <a class="ds-link" href="/speaking/">speaker kit</a></li>
+            <li><b>Speaks on</b> Startup ecosystems in mid-size cities &middot; go-to-market &middot; in-person selling &middot; event marketing &middot; breaking into tech (<a class="ds-link" href="/speaking/">speaker kit</a>)</li>
           </ul>
         </div>
 
         <h2 class="ds-display" style="font-size:var(--text-display-md);margin:52px 0 18px">Recent coverage</h2>
         <ul class="coverage">
-          <li><a class="ds-link" href="https://www.youtube.com/watch?v=du8KrOPdTkY" target="_blank" rel="noopener">Conejo Valley Visionaries (podcast) &mdash; &ldquo;How to Raise Money for Your Business (What Investors Really Want)&rdquo;</a> <span class="coverage__meta">October 2026</span></li>
-          <li><a class="ds-link" href="https://www.pacbiztimes.com/2026/10/02/ventura-pushes-the-accelerator-pedal/" target="_blank" rel="noopener">Pacific Coast Business Times &mdash; &ldquo;Ventura pushes the accelerator pedal&rdquo;</a> <span class="coverage__meta">By Jorge Mercado &middot; October 2026</span></li>
-          <li><a class="ds-link" href="https://ourventura.com/startup-ventura-connecting-early-stage-founders-with-mentors-and-funding/" target="_blank" rel="noopener">Our Ventura TV (Ventura cable channel 6) &mdash; &ldquo;Startup Ventura: Connecting Early-Stage Founders with Mentors and Funding&rdquo;</a> <span class="coverage__meta">Interview with George Alger &middot; September 2026</span></li>
-          <li><a class="ds-link" href="https://www.youtube.com/watch?v=EVHIP8QqFnc" target="_blank" rel="noopener">The Hustle, Ep. 1 (VC Locals Only) &mdash; &ldquo;Can Ventura become California&rsquo;s next startup hub?&rdquo;</a> <span class="coverage__meta">Hosted by Michael Buckley &middot; September 2026</span></li>
-          <li><a class="ds-link" href="https://finance.yahoo.com/small-business/articles/luke-erickson-launches-startup-ventura-150200274.html" target="_blank" rel="noopener">Yahoo Finance &mdash; &ldquo;Luke Erickson Launches Startup Ventura to Build a New Home for Technology Founders in Ventura County&rdquo;</a> <span class="coverage__meta">Via TMX Newsfile &middot; August 2026</span></li>
-          <li><a class="ds-link" href="https://open.spotify.com/episode/2ukvJkEWd2yvsWrbD0j6oQ" target="_blank" rel="noopener">Joe Knows Ventura (podcast) &mdash; &ldquo;Is Ventura Becoming The Next Silicon Valley? (with Luke Erickson)&rdquo;</a> <span class="coverage__meta">August 2026</span></li>
-          <li><a class="ds-link" href="https://lawire.com/luke-erickson-and-immanuel-portus-bring-reagans-story-to-life-through-a-historic-symphony-under-air-force-one/" target="_blank" rel="noopener">Los Angeles Wire &mdash; &ldquo;Luke Erickson and Immanuel Portus Bring Reagan&rsquo;s Story to Life Through a Historic Symphony Under Air Force One&rdquo;</a> <span class="coverage__meta">By Ethan Rogers &middot; July 2026</span></li>
+          <li><a class="ds-link" href="https://www.youtube.com/watch?v=du8KrOPdTkY" target="_blank" rel="noopener">Conejo Valley Visionaries (podcast): &ldquo;How to Raise Money for Your Business (What Investors Really Want)&rdquo;</a> <span class="coverage__meta">October 2026</span></li>
+          <li><a class="ds-link" href="https://www.pacbiztimes.com/2026/10/02/ventura-pushes-the-accelerator-pedal/" target="_blank" rel="noopener">Pacific Coast Business Times: &ldquo;Ventura pushes the accelerator pedal&rdquo;</a> <span class="coverage__meta">By Jorge Mercado &middot; October 2026</span></li>
+          <li><a class="ds-link" href="https://ourventura.com/startup-ventura-connecting-early-stage-founders-with-mentors-and-funding/" target="_blank" rel="noopener">Our Ventura TV (Ventura cable channel 6): &ldquo;Startup Ventura: Connecting Early-Stage Founders with Mentors and Funding&rdquo;</a> <span class="coverage__meta">Interview with George Alger &middot; September 2026</span></li>
+          <li><a class="ds-link" href="https://www.youtube.com/watch?v=EVHIP8QqFnc" target="_blank" rel="noopener">The Hustle, Ep. 1 (VC Locals Only): &ldquo;Can Ventura become California&rsquo;s next startup hub?&rdquo;</a> <span class="coverage__meta">Hosted by Michael Buckley &middot; September 2026</span></li>
+          <li><a class="ds-link" href="https://finance.yahoo.com/small-business/articles/luke-erickson-launches-startup-ventura-150200274.html" target="_blank" rel="noopener">Yahoo Finance: &ldquo;Luke Erickson Launches Startup Ventura to Build a New Home for Technology Founders in Ventura County&rdquo;</a> <span class="coverage__meta">Via TMX Newsfile &middot; August 2026</span></li>
+          <li><a class="ds-link" href="https://open.spotify.com/episode/2ukvJkEWd2yvsWrbD0j6oQ" target="_blank" rel="noopener">Joe Knows Ventura (podcast): &ldquo;Is Ventura Becoming The Next Silicon Valley? (with Luke Erickson)&rdquo;</a> <span class="coverage__meta">August 2026</span></li>
+          <li><a class="ds-link" href="https://lawire.com/luke-erickson-and-immanuel-portus-bring-reagans-story-to-life-through-a-historic-symphony-under-air-force-one/" target="_blank" rel="noopener">Los Angeles Wire: &ldquo;Luke Erickson and Immanuel Portus Bring Reagan&rsquo;s Story to Life Through a Historic Symphony Under Air Force One&rdquo;</a> <span class="coverage__meta">By Ethan Rogers &middot; July 2026</span></li>
         </ul>
 
         <h2 class="ds-display" style="font-size:var(--text-display-md);margin:52px 0 8px">As seen in</h2>
@@ -889,7 +892,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
         <div class="ds-card kit-card" style="margin-top:52px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap">
           <div>
             <div style="font-weight:600;color:var(--text-primary)">Need something that isn't here?</div>
-            <div style="font-size:14px;color:var(--text-secondary)">Different photo, a quote, background on Startup Ventura &mdash; just ask.</div>
+            <div style="font-size:14px;color:var(--text-secondary)">Different photo, a quote, background on Startup Ventura: just ask.</div>
           </div>
           <a class="ds-btn ds-btn--primary" href="mailto:lukeericksonwork@gmail.com?subject=Media%20inquiry">lukeericksonwork@gmail.com</a>
         </div>
@@ -901,7 +904,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
   <footer class="footer">
     <div class="container">
       <div class="footer__row">
-        <a class="ds-wordmark" href="/" aria-label="Luke Erickson — home">
+        <a class="ds-wordmark" href="/" aria-label="Luke Erickson, home">
         <svg class="ds-wordmark__mark ds-monogram" viewBox="0 0 120 120" width="32" height="32" role="img" aria-label="LE monogram">
           <g class="le-e"><rect x="50" y="14" width="20" height="62"/><rect x="50" y="14" width="56" height="18"/><rect x="50" y="37" width="40" height="16"/><rect x="50" y="58" width="56" height="18"/></g>
           <g class="le-l"><rect x="18" y="14" width="24" height="92"/><rect x="18" y="84" width="88" height="22"/></g>

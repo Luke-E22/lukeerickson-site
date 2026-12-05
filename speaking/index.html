@@ -146,6 +146,9 @@ a{color:var(--link);text-decoration:none;}
 .ds-display{font-family:var(--font-display);font-weight:var(--fw-display);line-height:var(--lh-display);letter-spacing:var(--ls-display);color:var(--text-primary);margin:0;}
 .ds-eyebrow{font-family:var(--font-sans);font-weight:var(--fw-semibold);font-size:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--accent-blue-ink);display:inline-flex;align-items:center;gap:.7em;}
 .ds-eyebrow--line::before{content:"";width:2rem;height:1px;background:currentColor;opacity:.6;flex:none;}
+/* Numbered section label: number, rule, label (homepage sections) */
+.ds-eyebrow__num{display:inline-flex;align-items:center;gap:.7em;font-variant-numeric:tabular-nums;}
+.ds-eyebrow__num::after{content:"";width:2rem;height:1px;background:currentColor;opacity:.6;flex:none;}
 .ds-prose{font-size:var(--text-body-lg);line-height:var(--lh-relaxed);color:var(--text-secondary);}
 .ds-prose p{margin:0;}
 .ds-prose p+p{margin-top:1.05em;}
@@ -715,7 +718,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
       "@type": "WebPage",
       "@id": "https://lukeerickson.com/speaking/",
       "url": "https://lukeerickson.com/speaking/",
-      "name": "Luke Erickson — Speaking",
+      "name": "Luke Erickson | Speaking",
       "about": { "@id": "https://lukeerickson.com/#luke" },
       "breadcrumb": { "@id": "https://lukeerickson.com/speaking/#breadcrumb" }
     },
@@ -755,7 +758,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
 
   <header class="site-header" id="siteHeader">
     <div class="site-header__inner">
-      <a class="ds-wordmark" href="/" aria-label="Luke Erickson — home">
+      <a class="ds-wordmark" href="/" aria-label="Luke Erickson, home">
         <svg class="ds-wordmark__mark ds-monogram" viewBox="0 0 120 120" width="32" height="32" role="img" aria-label="LE monogram">
           <g class="le-e"><rect x="50" y="14" width="20" height="62"/><rect x="50" y="14" width="56" height="18"/><rect x="50" y="37" width="40" height="16"/><rect x="50" y="58" width="56" height="18"/></g>
           <g class="le-l"><rect x="18" y="14" width="24" height="92"/><rect x="18" y="84" width="88" height="22"/></g>
@@ -786,7 +789,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
       <div class="container" style="max-width:880px">
         <span class="ds-eyebrow ds-eyebrow--line">Speaking</span>
         <h1 class="ds-display" style="font-size:var(--text-display-lg);margin:14px 0 14px;max-width:18ch">Startup ecosystem &amp; entrepreneurship speaker.</h1>
-        <p class="ds-prose" style="max-width:52ch">I speak to founders, sales teams, civic groups, and classrooms &mdash; direct, specific, and built from doing the work rather than theorizing about it. Based in Ventura County, California, and at home on any stage from Santa Barbara to Los Angeles.</p>
+        <p class="ds-prose" style="max-width:52ch">I speak to founders, sales teams, civic groups, and classrooms. The talks are direct, specific, and built from doing the work rather than theorizing about it. Based in Ventura County, California, and at home on any stage from Santa Barbara to Los Angeles.</p>
         <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:22px">
           <a class="ds-btn ds-btn--primary" href="/#contact">Book me to speak <span class="ds-btn__icon"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></a>
           <a class="ds-btn ds-btn--secondary" href="/press/">Press kit</a>
@@ -814,7 +817,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
           </div>
           <div class="ds-card kit-card talk">
             <h3 class="talk__title">In-person selling</h3>
-            <p class="talk__abs">Why showing up still out-converts every channel. Reading the room, earning the next meeting, and the habits of high-volume outbound that carry into every deal — built on ten years of carrying a quota.</p>
+            <p class="talk__abs">Why showing up still out-converts every channel. Reading the room, earning the next meeting, and the habits of high-volume outbound that carry into every deal, built on ten years of carrying a quota.</p>
           </div>
           <div class="ds-card kit-card talk">
             <h3 class="talk__title">Event marketing</h3>
@@ -835,23 +838,23 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
         </ul>
 
         <h2 class="ds-display" style="font-size:var(--text-display-md);margin:52px 0 18px">Classroom &amp; campus talks</h2>
-        <p class="ds-prose" style="max-width:56ch">I mentor students at CSU Channel Islands and gladly say yes to classroom conversations at campuses across the region &mdash; entrepreneurship courses, business clubs, and career panels on breaking into tech. It isn&rsquo;t only college: in October 2026 I taught a one-hour entrepreneurship class at the <a class="ds-link" href="https://startupventura.com/news-boys-girls-club" target="_blank" rel="noopener">Boys &amp; Girls Club of Greater Ventura</a> &mdash; my own story first, then every student picked a real problem, designed a solution, and named the business they&rsquo;d build around it. If you teach, run a student org, or lead a youth program in Ventura County, <a class="ds-link" href="/#contact">reach out</a>.</p>
+        <p class="ds-prose" style="max-width:56ch">I mentor students at CSU Channel Islands and gladly say yes to classroom conversations at campuses across the region: entrepreneurship courses, business clubs, and career panels on breaking into tech. It isn&rsquo;t only college: in October 2026 I taught a one-hour entrepreneurship class at the <a class="ds-link" href="https://startupventura.com/news-boys-girls-club" target="_blank" rel="noopener">Boys &amp; Girls Club of Greater Ventura</a>: my own story first, then every student picked a real problem, designed a solution, and named the business they&rsquo;d build around it. If you teach, run a student org, or lead a youth program in Ventura County, <a class="ds-link" href="/#contact">reach out</a>.</p>
 
         <h2 class="ds-display" style="font-size:var(--text-display-md);margin:52px 0 18px">For organizers</h2>
         <div class="kit-grid">
           <div class="ds-card kit-card bio-card">
-            <h3 class="kit-label">Introduction bio &mdash; about 75 words</h3>
+            <h3 class="kit-label">Introduction bio, about 75 words</h3>
             <div class="bio-card__text" id="bio-speaker"><p>Luke Erickson is the founder, chairman and executive director of Startup Ventura, the 501(c)(3) tech accelerator built to keep Ventura County&rsquo;s most ambitious builders growing companies locally. A ten-year sales operator with more than $14 million in career pipeline generated, he built and exited the creator-economy fintech One Tap and led business development at Popl. He serves on the boards of the New West Symphony and the Serra Cross Conservancy, and mentors students at CSU Channel Islands.</p></div>
             <button class="ds-btn ds-btn--secondary ds-btn--sm copy-btn" type="button" data-copy="#bio-speaker">Copy</button>
           </div>
           <div class="ds-card kit-card">
             <h3 class="kit-label">Materials</h3>
             <ul class="facts">
-              <li><b>Headshots</b> <a class="ds-link" href="/press/">In the press kit</a> &mdash; square and vertical, free to use with credit</li>
+              <li><b>Headshots</b> <a class="ds-link" href="/press/">In the press kit</a>, square and vertical, free to use with credit</li>
               <li><b>Full bios</b> about 50 / 115 / 285 words, <a class="ds-link" href="/press/">copy-ready</a></li>
               <li><b>Formats</b> Keynotes, panels, workshops, podcasts, and classroom visits</li>
               <li><b>Home base</b> Ventura, California. I travel anywhere in the state.</li>
-              <li><b>Booking</b> <a class="ds-link" href="mailto:lukeericksonwork@gmail.com?subject=Speaking%20inquiry">lukeericksonwork@gmail.com</a> &mdash; include the date, audience, and topic and I&rsquo;ll reply within a day</li>
+              <li><b>Booking</b> <a class="ds-link" href="mailto:lukeericksonwork@gmail.com?subject=Speaking%20inquiry">lukeericksonwork@gmail.com</a>. Include the date, audience, and topic and I&rsquo;ll reply within a day</li>
             </ul>
           </div>
         </div>
@@ -863,7 +866,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
   <footer class="footer">
     <div class="container">
       <div class="footer__row">
-        <a class="ds-wordmark" href="/" aria-label="Luke Erickson — home">
+        <a class="ds-wordmark" href="/" aria-label="Luke Erickson, home">
         <svg class="ds-wordmark__mark ds-monogram" viewBox="0 0 120 120" width="32" height="32" role="img" aria-label="LE monogram">
           <g class="le-e"><rect x="50" y="14" width="20" height="62"/><rect x="50" y="14" width="56" height="18"/><rect x="50" y="37" width="40" height="16"/><rect x="50" y="58" width="56" height="18"/></g>
           <g class="le-l"><rect x="18" y="14" width="24" height="92"/><rect x="18" y="84" width="88" height="22"/></g>

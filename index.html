@@ -149,6 +149,9 @@ a{color:var(--link);text-decoration:none;}
 .ds-display{font-family:var(--font-display);font-weight:var(--fw-display);line-height:var(--lh-display);letter-spacing:var(--ls-display);color:var(--text-primary);margin:0;}
 .ds-eyebrow{font-family:var(--font-sans);font-weight:var(--fw-semibold);font-size:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--accent-blue-ink);display:inline-flex;align-items:center;gap:.7em;}
 .ds-eyebrow--line::before{content:"";width:2rem;height:1px;background:currentColor;opacity:.6;flex:none;}
+/* Numbered section label: number, rule, label (homepage sections) */
+.ds-eyebrow__num{display:inline-flex;align-items:center;gap:.7em;font-variant-numeric:tabular-nums;}
+.ds-eyebrow__num::after{content:"";width:2rem;height:1px;background:currentColor;opacity:.6;flex:none;}
 .ds-prose{font-size:var(--text-body-lg);line-height:var(--lh-relaxed);color:var(--text-secondary);}
 .ds-prose p{margin:0;}
 .ds-prose p+p{margin-top:1.05em;}
@@ -828,7 +831,7 @@ picture{display:contents;}
   "@id": "https://lukeerickson.com/#website",
   "url": "https://lukeerickson.com/",
   "name": "Luke Erickson",
-  "description": "Luke Erickson — founder, chairman and executive director of Startup Ventura, entrepreneur in Ventura, California.",
+  "description": "Luke Erickson, founder, chairman and executive director of Startup Ventura, entrepreneur in Ventura, California.",
   "publisher": { "@id": "https://lukeerickson.com/#luke" },
   "inLanguage": "en"
 }
@@ -916,7 +919,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
 
   <header class="site-header" id="siteHeader">
     <div class="site-header__inner">
-      <a class="ds-wordmark" href="/" aria-label="Luke Erickson — home">
+      <a class="ds-wordmark" href="/" aria-label="Luke Erickson, home">
         <svg class="ds-wordmark__mark ds-monogram" viewBox="0 0 120 120" width="32" height="32" role="img" aria-label="LE monogram">
           <g class="le-e"><rect x="50" y="14" width="20" height="62"/><rect x="50" y="14" width="56" height="18"/><rect x="50" y="37" width="40" height="16"/><rect x="50" y="58" width="56" height="18"/></g>
           <g class="le-l"><rect x="18" y="14" width="24" height="92"/><rect x="18" y="84" width="88" height="22"/></g>
@@ -1003,7 +1006,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
       <div class="container">
         <div class="clips__head reveal">
           <div>
-            <span class="ds-eyebrow ds-eyebrow--line">Clips</span>
+            <span class="ds-eyebrow ds-eyebrow--num"><span class="ds-eyebrow__num" aria-hidden="true">01</span>Clips</span>
             <h2 class="ds-display" id="clips-title" style="font-size:var(--text-display-md)">Clips from recent interviews.</h2>
           </div>
           <div class="clips__arrows">
@@ -1062,13 +1065,13 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
     <section class="section section--tight" id="press" aria-label="Press">
       <div class="container">
         <div class="press reveal">
-          <span class="ds-eyebrow ds-eyebrow--line">As featured in</span>
+          <span class="ds-eyebrow ds-eyebrow--num"><span class="ds-eyebrow__num" aria-hidden="true">02</span>As featured in</span>
           <div class="press__grid">
             <div class="press__card press__card--wide">
               <div class="press__outlet">Pacific Coast Business Times</div>
               <h2 class="ds-display press__headline"><a class="press__headline-link" href="https://www.pacbiztimes.com/2026/10/02/ventura-pushes-the-accelerator-pedal/" target="_blank" rel="noopener">Ventura pushes the accelerator&nbsp;pedal</a></h2>
               <blockquote class="press__pull"><p>&ldquo;I thought this was going to be my 10-year passion project for the county&hellip;&rdquo;</p><cite>Luke Erickson, to the Business Times</cite></blockquote>
-              <p class="press__quote">The tri-county business weekly on why Startup Ventura is launching now rather than in ten years &mdash; the board insisted &mdash; and the Trade Desk precedent that says it can work here.</p>
+              <p class="press__quote">The tri-county business weekly on why Startup Ventura is launching now rather than in ten years (the board insisted), and the Trade Desk precedent that says it can work here.</p>
               <div class="press__meta">
                 <a class="ds-btn ds-btn--link" href="https://www.pacbiztimes.com/2026/10/02/ventura-pushes-the-accelerator-pedal/" target="_blank" rel="noopener">Read the article <span class="ds-btn__icon"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></a>
                 <span class="press__date">By Jorge Mercado &middot; October 2026</span>
@@ -1120,13 +1123,13 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
         <div class="about__grid">
           <picture><source type="image/avif" srcset="assets/img/luke-erickson-about-400.avif 400w, assets/img/luke-erickson-about-760.avif 760w" sizes="(max-width:880px) 360px, 460px"><source type="image/webp" srcset="assets/img/luke-erickson-about-400.webp 400w, assets/img/luke-erickson-about-760.webp 760w" sizes="(max-width:880px) 360px, 460px"><img class="about__photo reveal" src="assets/img/luke-erickson-about.jpg" width="788" height="985" alt="Luke Erickson" loading="lazy" decoding="async" /></picture>
           <div class="about__body">
-            <span class="ds-eyebrow ds-eyebrow--line">How this started</span>
+            <span class="ds-eyebrow ds-eyebrow--num"><span class="ds-eyebrow__num" aria-hidden="true">03</span>How this started</span>
             <h2 class="ds-display" style="font-size:var(--text-display-md);max-width:16ch">It started at Aloha Steakhouse.</h2>
             <div class="ds-prose" style="max-width:54ch">
               <p>After my exit, I joined Rotary and got paired with the deputy mayor, Doug Halter, as my mentor. We sat down at Aloha Steakhouse and talked about business. When I told him about my background in tech, he said it reminded him of the incubator that used to be at City Hall.</p>
               <p>I had never heard of it. It had gone away about a decade earlier. I asked if any successes came out of it, and he said The Trade Desk. In the venture world, you dream of having that.</p>
               <p>I asked if there was any motivation to bring it back. He told me it was number two on the city&rsquo;s strategic plan. I asked what had happened with it, and the answer was nothing. Government only has so much bandwidth, so I set out to do it and partner with the city.</p>
-              <p><a class="ds-link" href="https://startupventura.com/lukeerickson" target="_blank" rel="noopener">Startup Ventura</a> came together faster than I was ready for, especially the people who joined our board. Our first cohort launches in the first quarter of 2027.</p>
+              <p><a class="ds-link" href="https://startupventura.com/lukeerickson" target="_blank" rel="noopener">Startup Ventura</a> came together faster than I was ready for, especially the people who joined our board. Our first cohort launches in the first quarter of 2027 and runs 12 weeks.</p>
             </div>
             <a class="ds-btn ds-btn--link" href="/about/me/">Read my full story <span class="ds-btn__icon"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></a>
           </div>
@@ -1138,7 +1141,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
     <section class="section section--tight" id="startup-ventura">
       <div class="container">
         <div class="section__head reveal">
-          <span class="ds-eyebrow ds-eyebrow--line">Startup Ventura</span>
+          <span class="ds-eyebrow ds-eyebrow--num"><span class="ds-eyebrow__num" aria-hidden="true">04</span>Startup Ventura</span>
           <h2 class="ds-display" style="font-size:var(--text-display-md)">Bringing Ventura County's startup engine back.</h2>
         </div>
         <div class="sv-grid reveal">
@@ -1170,7 +1173,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
     <section class="section" id="philanthropy">
       <div class="container">
         <div class="section__head reveal">
-          <span class="ds-eyebrow ds-eyebrow--line">Philanthropy</span>
+          <span class="ds-eyebrow ds-eyebrow--num"><span class="ds-eyebrow__num" aria-hidden="true">05</span>Philanthropy</span>
           <h2 class="ds-display" style="font-size:var(--text-display-md)">The other half of the r&eacute;sum&eacute;.</h2>
           <p class="give-lede">When I was deciding whether to stay in Ventura, I made a pros and cons list. There was no one big reason to stay, just a lot of little things I didn&rsquo;t want to give up. This is where I put my time now.</p>
         </div>
@@ -1209,7 +1212,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
       <div class="container">
         <div class="speak__grid reveal">
           <div class="speak__intro">
-            <span class="ds-eyebrow ds-eyebrow--line">Speaking</span>
+            <span class="ds-eyebrow ds-eyebrow--num"><span class="ds-eyebrow__num" aria-hidden="true">06</span>Speaking</span>
             <h2 class="ds-display" style="font-size:var(--text-display-md);max-width:14ch">Talks on building, selling, and breaking in.</h2>
             <p class="ds-prose" style="max-width:46ch">I speak to founders, sales teams and students about building companies, selling and breaking into tech.</p>
             <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:22px"><a class="ds-btn ds-btn--primary" href="#contact" style="margin-top:0">Book me to speak <span class="ds-btn__icon"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></a> <a class="ds-btn ds-btn--link" href="/speaking/">Full speaker kit <span class="ds-btn__icon"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></a></div>
@@ -1247,7 +1250,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
             <figcaption class="quote__by">Jeff &middot; Venture &amp; private equity</figcaption>
           </figure>
           <figure class="quote">
-            <blockquote class="ds-display quote__text">&ldquo;Luke and the team are building something from the ground up &mdash; bringing together education, capital, entrepreneurs, and government to create the kind of community where founders can actually succeed.&rdquo;</blockquote>
+            <blockquote class="ds-display quote__text">&ldquo;Luke and the team are building something from the ground up, bringing together education, capital, entrepreneurs, and government to create the kind of community where founders can actually succeed.&rdquo;</blockquote>
             <figcaption class="quote__by">Rob Russel</figcaption>
           </figure>
         </div>
@@ -1259,7 +1262,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
       <div class="container">
         <div class="contact__grid">
           <div class="contact__copy">
-            <span class="ds-eyebrow ds-eyebrow--line">Get in touch</span>
+            <span class="ds-eyebrow ds-eyebrow--num"><span class="ds-eyebrow__num" aria-hidden="true">07</span>Get in touch</span>
             <h2 class="ds-display" style="font-size:var(--text-display-md);max-width:13ch">Let's grab coffee.</h2>
             <p class="ds-prose" style="max-width:48ch">No pitch required. I read every note, whether you're building something, talking through an idea, or just want to connect. I'm especially glad to hear from fellow founders, and I'm always open to board seats, speaking, and coaching.</p>
             <form class="contact__form" id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
@@ -1315,7 +1318,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
     <section class="section section--tight" id="guides">
       <div class="container">
         <div class="section__head reveal">
-          <span class="ds-eyebrow ds-eyebrow--line">Guides</span>
+          <span class="ds-eyebrow ds-eyebrow--num"><span class="ds-eyebrow__num" aria-hidden="true">08</span>Guides</span>
           <h2 class="ds-display" style="font-size:var(--text-display-md)">Longer answers, written down.</h2>
         </div>
         <ul class="guide-list reveal">
@@ -1331,7 +1334,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
   <footer class="footer">
     <div class="container">
       <div class="footer__row">
-        <a class="ds-wordmark" href="/" aria-label="Luke Erickson — home">
+        <a class="ds-wordmark" href="/" aria-label="Luke Erickson, home">
           <svg class="ds-wordmark__mark ds-monogram" viewBox="0 0 120 120" width="32" height="32" role="img" aria-label="LE monogram">
             <g class="le-e"><rect x="50" y="14" width="20" height="62"/><rect x="50" y="14" width="56" height="18"/><rect x="50" y="37" width="40" height="16"/><rect x="50" y="58" width="56" height="18"/></g>
             <g class="le-l"><rect x="18" y="14" width="24" height="92"/><rect x="18" y="84" width="88" height="22"/></g>

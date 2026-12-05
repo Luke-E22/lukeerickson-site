@@ -146,6 +146,9 @@ a{color:var(--link);text-decoration:none;}
 .ds-display{font-family:var(--font-display);font-weight:var(--fw-display);line-height:var(--lh-display);letter-spacing:var(--ls-display);color:var(--text-primary);margin:0;}
 .ds-eyebrow{font-family:var(--font-sans);font-weight:var(--fw-semibold);font-size:var(--text-eyebrow);letter-spacing:var(--ls-eyebrow);text-transform:uppercase;color:var(--accent-blue-ink);display:inline-flex;align-items:center;gap:.7em;}
 .ds-eyebrow--line::before{content:"";width:2rem;height:1px;background:currentColor;opacity:.6;flex:none;}
+/* Numbered section label: number, rule, label (homepage sections) */
+.ds-eyebrow__num{display:inline-flex;align-items:center;gap:.7em;font-variant-numeric:tabular-nums;}
+.ds-eyebrow__num::after{content:"";width:2rem;height:1px;background:currentColor;opacity:.6;flex:none;}
 .ds-prose{font-size:var(--text-body-lg);line-height:var(--lh-relaxed);color:var(--text-secondary);}
 .ds-prose p{margin:0;}
 .ds-prose p+p{margin-top:1.05em;}
@@ -755,7 +758,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
 
   <header class="site-header" id="siteHeader">
     <div class="site-header__inner">
-      <a class="ds-wordmark" href="/" aria-label="Luke Erickson — home">
+      <a class="ds-wordmark" href="/" aria-label="Luke Erickson, home">
         <svg class="ds-wordmark__mark ds-monogram" viewBox="0 0 120 120" width="32" height="32" role="img" aria-label="LE monogram">
           <g class="le-e"><rect x="50" y="14" width="20" height="62"/><rect x="50" y="14" width="56" height="18"/><rect x="50" y="37" width="40" height="16"/><rect x="50" y="58" width="56" height="18"/></g>
           <g class="le-l"><rect x="18" y="14" width="24" height="92"/><rect x="18" y="84" width="88" height="22"/></g>
@@ -788,22 +791,22 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
         <h1 class="ds-display" style="font-size:var(--text-display-lg);margin:14px 0 10px;max-width:20ch">How to start a nonprofit in your 20s.</h1>
         <p style="color:var(--text-muted);font-size:var(--text-body-sm);margin-bottom:6px">By Luke Erickson &middot; Updated August 2026</p>
         <div class="ds-prose" style="max-width:62ch">
-          <p>I founded Startup Ventura, a 501(c)(3) tech accelerator, at 24. Since then it has earned a founding investment from the City of Ventura and Candid&rsquo;s Platinum Seal of Transparency &mdash; the highest level, held by fewer than one percent of U.S. nonprofits. Here is what I&rsquo;d tell anyone in their 20s thinking about starting one.</p>
+          <p>I founded Startup Ventura, a 501(c)(3) tech accelerator, at 24. Since then it has earned a founding investment from the City of Ventura and Candid&rsquo;s Platinum Seal of Transparency, the highest level, held by fewer than one percent of U.S. nonprofits. Here is what I&rsquo;d tell anyone in their 20s thinking about starting one.</p>
 
 <h2 class="ds-display" style="font-size:var(--text-h3);margin:34px 0 10px">Start with a problem you&rsquo;ve watched, not a cause you admire</h2>
-          <p>The strongest nonprofits I know began as an itch their founder couldn&rsquo;t leave alone. Mine was watching Ventura County raise ambitious, talented people, educate them at strong local universities &mdash; and then lose them to bigger startup hubs, because there was nowhere local to build. I didn&rsquo;t start with &ldquo;I want to run a nonprofit.&rdquo; I started with a problem I had watched for years and couldn&rsquo;t accept. If you can&rsquo;t describe your problem in one sentence that makes a stranger nod, keep sharpening before you incorporate anything.</p>
+          <p>The strongest nonprofits I know began as an itch their founder couldn&rsquo;t leave alone. Mine was watching Ventura County raise ambitious, talented people, educate them at strong local universities, and then lose them to bigger startup hubs, because there was nowhere local to build. I didn&rsquo;t start with &ldquo;I want to run a nonprofit.&rdquo; I started with a problem I had watched for years and couldn&rsquo;t accept. If you can&rsquo;t describe your problem in one sentence that makes a stranger nod, keep sharpening before you incorporate anything.</p>
 <h2 class="ds-display" style="font-size:var(--text-h3);margin:34px 0 10px">Pick the structure on purpose</h2>
-          <p>We chose 501(c)(3) status deliberately, and it shaped everything after. It signals to cities, foundations, and donors that the mission is the point &mdash; nobody owns Startup Ventura, and nobody exits it. That credibility is the entire reason a city government could write a founding investment to something run by a 24-year-old. The trade is real accountability: filings, a governing board, and transparency obligations. Take the trade. In your 20s, borrowed structure is borrowed trust.</p>
+          <p>We chose 501(c)(3) status deliberately, and it shaped everything after. It signals to cities, foundations, and donors that the mission is the point: nobody owns Startup Ventura, and nobody exits it. That credibility is the entire reason a city government could write a founding investment to something run by a 24-year-old. The trade is real accountability: filings, a governing board, and transparency obligations. Take the trade. In your 20s, borrowed structure is borrowed trust.</p>
 <h2 class="ds-display" style="font-size:var(--text-h3);margin:34px 0 10px">Recruit a board that&rsquo;s been where you&rsquo;re going</h2>
-          <p>My board is made up of operators whose companies carry more than $4.5 billion in combined exit value. None of them joined because of what I had accomplished &mdash; I was 24. They joined because the problem was real, the ask was specific, and they could see exactly how their experience would be used. Ask people a decade or three ahead of you. The worst they can say is no, and in my experience people root for a 20-something who shows up prepared and asks directly.</p>
+          <p>My board is made up of operators whose companies carry more than $4.5 billion in combined exit value. None of them joined because of what I had accomplished. I was 24. They joined because the problem was real, the ask was specific, and they could see exactly how their experience would be used. Ask people a decade or three ahead of you. The worst they can say is no, and in my experience people root for a 20-something who shows up prepared and asks directly.</p>
 <h2 class="ds-display" style="font-size:var(--text-h3);margin:34px 0 10px">Win one institution early</h2>
-          <p>Our founding investment from the City of Ventura changed how every subsequent conversation went. One respected institution saying &ldquo;we&rsquo;re in&rdquo; converts your project from a young person&rsquo;s idea into civic infrastructure. Pick the institution whose blessing your mission actually needs &mdash; a city, a school district, a hospital, a foundation &mdash; and earn it with specifics: what you&rsquo;ll do, what it costs, how they&rsquo;ll know it worked.</p>
+          <p>Our founding investment from the City of Ventura changed how every subsequent conversation went. One respected institution saying &ldquo;we&rsquo;re in&rdquo; converts your project from a young person&rsquo;s idea into civic infrastructure. Pick the institution whose blessing your mission actually needs (a city, a school district, a hospital, a foundation) and earn it with specifics: what you&rsquo;ll do, what it costs, how they&rsquo;ll know it worked.</p>
 <h2 class="ds-display" style="font-size:var(--text-h3);margin:34px 0 10px">Make transparency your moat</h2>
-          <p>A founder in their 20s starts with a credibility deficit. Radical transparency is how you erase it. We pursued Candid&rsquo;s Platinum Seal of Transparency early &mdash; the highest level, held by fewer than one percent of U.S. nonprofits &mdash; precisely because donors shouldn&rsquo;t have to take a young founder&rsquo;s word for anything. Publish what you&rsquo;d want to see if you were the one writing checks.</p>
+          <p>A founder in their 20s starts with a credibility deficit. Radical transparency is how you erase it. We pursued Candid&rsquo;s Platinum Seal of Transparency early (the highest level, held by fewer than one percent of U.S. nonprofits) precisely because donors shouldn&rsquo;t have to take a young founder&rsquo;s word for anything. Publish what you&rsquo;d want to see if you were the one writing checks.</p>
 <h2 class="ds-display" style="font-size:var(--text-h3);margin:34px 0 10px">Throw the benefit before you feel ready</h2>
           <p>Our first annual benefit drew 75 supporters and raised funds toward our inaugural cohort of founders launching in the first quarter of 2027. I&rsquo;m a sales guy, so this part came easier to me than the paperwork, but the lesson holds either way: nothing makes a mission real like a room full of people who came because you asked. You will never feel ready. Set the date.</p>
 <h2 class="ds-display" style="font-size:var(--text-h3);margin:34px 0 10px">Your 20s are the unfair advantage</h2>
-          <p>You have energy institutions can&rsquo;t buy, no bad habits to unlearn, and decades to compound what you build. What you don&rsquo;t have &mdash; gray hair, a track record &mdash; you borrow: through your board, your institutional partners, and your transparency. My favorite quote belongs to Arnold Schwarzenegger: call me anything, but never call me a self-made man. Nobody builds one of these alone, and asking for help early is the most underrated move in the whole playbook.</p>
+          <p>You have energy institutions can&rsquo;t buy, no bad habits to unlearn, and decades to compound what you build. What you don&rsquo;t have (gray hair, a track record) you borrow: through your board, your institutional partners, and your transparency. My favorite quote belongs to Arnold Schwarzenegger: call me anything, but never call me a self-made man. Nobody builds one of these alone, and asking for help early is the most underrated move in the whole playbook.</p>
 
         </div>
         <div class="story__cta ds-card ds-card--glass page-cta">
@@ -825,7 +828,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
   <footer class="footer">
     <div class="container">
       <div class="footer__row">
-        <a class="ds-wordmark" href="/" aria-label="Luke Erickson — home">
+        <a class="ds-wordmark" href="/" aria-label="Luke Erickson, home">
         <svg class="ds-wordmark__mark ds-monogram" viewBox="0 0 120 120" width="32" height="32" role="img" aria-label="LE monogram">
           <g class="le-e"><rect x="50" y="14" width="20" height="62"/><rect x="50" y="14" width="56" height="18"/><rect x="50" y="37" width="40" height="16"/><rect x="50" y="58" width="56" height="18"/></g>
           <g class="le-l"><rect x="18" y="14" width="24" height="92"/><rect x="18" y="84" width="88" height="22"/></g>

@@ -207,7 +207,7 @@
         // Netlify Forms isn't active (detection off or not yet deployed) — open a
         // pre-filled email to Luke so the note still reaches him.
         var subject = encodeURIComponent('Message from ' + (val('name') || 'your website'));
-        var bodyTxt = encodeURIComponent((val('message') || '') + '\n\n— ' + (val('name') || '') + (val('email') ? ' <' + val('email') + '>' : ''));
+        var bodyTxt = encodeURIComponent((val('message') || '') + '\n\n' + (val('name') || '') + (val('email') ? ' <' + val('email') + '>' : ''));
         window.location.href = 'mailto:lukeericksonwork@gmail.com?subject=' + subject + '&body=' + bodyTxt;
         reveal();
       };
