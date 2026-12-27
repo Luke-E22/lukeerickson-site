@@ -305,6 +305,38 @@
     box.addEventListener('click', function (e) { if (e.target === box || e.target === closeBtn) closeBox(); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && box.classList.contains('is-open')) closeBox(); });
   })();
+  /* GUEST LIST START: videos (delete from START to END to remove) */
+  (function () {
+    var section = document.getElementById('guest-list');
+    if (!section) return;
+    Array.prototype.forEach.call(section.querySelectorAll('.guest__toggle'), function (btn) {
+      var video = document.getElementById(btn.getAttribute('aria-controls'));
+      if (!video) return;
+      var name = btn.getAttribute('aria-label').replace('Play video: ', '');
+      var chosen = null; // null until the visitor presses the button, then true (play) or false (pause)
+      video.muted = true;
+      function play() { var p = video.play(); if (p && p.catch) p.catch(function () {}); }
+      function label() {
+        btn.classList.toggle('is-playing', !video.paused);
+        btn.setAttribute('aria-label', (video.paused ? 'Play' : 'Pause') + ' video: ' + name);
+      }
+      video.addEventListener('play', label);
+      video.addEventListener('pause', label);
+      btn.addEventListener('click', function () {
+        chosen = video.paused;
+        if (chosen) play(); else video.pause();
+      });
+      if (!('IntersectionObserver' in window)) return;
+      new IntersectionObserver(function (entries) {
+        var visible = entries[entries.length - 1].isIntersecting;
+        var auto = video.hasAttribute('data-guest-autoplay') && motion() === 'rich' && !prefersReduced();
+        if (!visible) video.pause();
+        else if (chosen === true || (chosen === null && auto)) play();
+      }, { threshold: 0.4 }).observe(video);
+    });
+  })();
+  /* GUEST LIST END: videos */
+
   /* ---------- Clips row and player ---------- */
   (function () {
     var row = document.getElementById('clipsRow');

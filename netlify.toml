@@ -28,3 +28,10 @@
 
 # NOTE: CSS/JS intentionally fall through to Netlify's revalidating default
 # (must-revalidate + ETag) so a deploy never serves stale styles/scripts.
+
+# GUEST LIST START: cache the event videos for a week
+[[headers]]
+  for = "/assets/video/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+# GUEST LIST END

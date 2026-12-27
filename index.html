@@ -702,6 +702,33 @@ picture{display:contents;}
   #philanthropy .talk__title{font-size:18px;}
   #philanthropy .talk__abs{font-size:14px;line-height:1.45;}
 }
+
+/* GUEST LIST START: styles (delete from START to END to remove) */
+.guest__grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:center;}
+.guest__copy{display:flex;flex-direction:column;align-items:flex-start;gap:22px;}
+.guest__title{font-size:var(--text-display-lg);}
+.guest__lead{margin:0;max-width:44ch;}
+.guest__join{display:flex;flex-direction:column;align-items:flex-start;gap:12px;}
+.guest__note{margin:0;font-size:var(--text-body-sm);color:var(--text-muted);}
+.guest__qr{display:flex;align-items:center;gap:16px;}
+.guest__qr img{width:104px;height:104px;border-radius:var(--radius-sm);}
+.guest__qr p{margin:0;max-width:22ch;font-size:var(--text-body-sm);line-height:1.5;color:var(--text-secondary);}
+.guest__videos{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.guest__video{position:relative;margin:0;}
+.guest__video:nth-child(2){margin-top:44px;}
+.guest__video video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:var(--radius-lg);background:var(--color-surface-sunken);box-shadow:var(--shadow-md);}
+.guest__video figcaption{margin-top:12px;font-size:var(--text-body-sm);color:var(--text-secondary);}
+.guest__toggle{position:absolute;top:12px;right:12px;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.94);cursor:pointer;}
+.guest__toggle::before{content:"";position:absolute;left:17px;top:14px;border-left:13px solid #10141a;border-top:8px solid transparent;border-bottom:8px solid transparent;}
+.guest__toggle.is-playing::before{left:15px;width:5px;height:16px;border:solid #10141a;border-width:0 5px;box-sizing:content-box;}
+.guest__toggle:focus-visible{outline:none;box-shadow:var(--ring-focus);}
+@media (max-width:880px){
+  .guest__grid{grid-template-columns:1fr;}
+  .guest__qr{display:none;}
+  .guest__videos{gap:12px;}
+  .guest__video:nth-child(2){margin-top:0;}
+}
+/* GUEST LIST END: styles */
 </style>
 
 <link rel="icon" type="image/svg+xml" href="assets/logo/LE-monogram.svg" />
@@ -928,6 +955,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
       </a>
       <nav class="site-nav" aria-label="Primary">
         <div class="site-nav__links" id="navLinks">
+          <a class="nav-link" href="#guest-list" data-guest-list>The Guest List</a>
           <a class="nav-link" href="/about/me/">My story</a>
           <a class="nav-link" href="/speaking/">Speaking</a>
           <a class="nav-link" href="/press/">Press</a>
@@ -956,7 +984,10 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
             <h1 class="ds-display hero__name">Luke Erickson</h1>
             <p class="ds-prose hero__lead">I started Startup Ventura because I kept meeting talented people in Ventura County with a real idea and nowhere to take it.</p>
             <div class="hero__cta">
-              <a class="ds-btn ds-btn--primary ds-btn--lg" href="#contact">Get in touch <span class="ds-btn__icon"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></a>
+              <!-- GUEST LIST START: hero button -->
+              <a class="ds-btn ds-btn--coral ds-btn--lg" href="#guest-list">Join The Guest List <span class="ds-btn__icon"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></a>
+              <!-- GUEST LIST END: hero button -->
+              <a class="ds-btn ds-btn--secondary ds-btn--lg" href="#contact">Get in touch</a>
               <a class="ds-btn ds-btn--link" href="/about/me/">Read the story <span class="ds-btn__icon"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></a>
             </div>
           </div>
@@ -1000,6 +1031,38 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
         </div>
       </div>
     </section>
+
+    <!-- GUEST LIST START: section (delete from START to END to remove) -->
+    <section class="section guest" id="guest-list" aria-labelledby="guest-title">
+      <div class="container guest__grid">
+        <div class="guest__copy reveal">
+          <span class="ds-eyebrow ds-eyebrow--line">Private events</span>
+          <h2 class="ds-display guest__title" id="guest-title">The Guest List</h2>
+          <p class="ds-prose guest__lead">Private symphony receptions, executive dinners and black tie galas, hosted by my team and me. The Guest List is where we share each one first, with the details and tickets.</p>
+          <div class="guest__join">
+            <a class="ds-btn ds-btn--coral ds-btn--lg" href="https://www.instagram.com/channel/ztDXgJbhqYD_7NQs/" target="_blank" rel="noopener">Join The Guest List <span class="ds-btn__icon"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span></a>
+            <p class="guest__note">Opens our channel on Instagram. Joining doesn&rsquo;t reserve a seat.</p>
+          </div>
+          <div class="guest__qr">
+            <img src="assets/img/guest-list/guest-list-qr.svg" width="104" height="104" alt="QR code that opens The Guest List on Instagram" loading="lazy" decoding="async" />
+            <p>On a computer? Scan this with your phone to join.</p>
+          </div>
+        </div>
+        <div class="guest__videos reveal">
+          <figure class="guest__video">
+            <video id="guestVideo1" data-guest-autoplay muted loop playsinline preload="none" width="720" height="1280" poster="assets/img/guest-list/guest-list-symphony-and-soiree-poster.jpg" aria-label="Guests in black tie at Symphony and Soir&eacute;e in Thousand Oaks. No sound."><source src="assets/video/guest-list-symphony-and-soiree.mp4" type="video/mp4" /></video>
+            <button class="guest__toggle" type="button" aria-controls="guestVideo1" aria-label="Play video: Symphony and Soir&eacute;e"></button>
+            <figcaption>Symphony &amp; Soir&eacute;e</figcaption>
+          </figure>
+          <figure class="guest__video">
+            <video id="guestVideo2" muted loop playsinline preload="none" width="720" height="1280" poster="assets/img/guest-list/guest-list-both-events-poster.jpg" aria-label="Moments from the Startup Ventura Annual Benefit and Symphony and Soir&eacute;e. No sound."><source src="assets/video/guest-list-both-events.mp4" type="video/mp4" /></video>
+            <button class="guest__toggle" type="button" aria-controls="guestVideo2" aria-label="Play video: Annual Benefit and Soir&eacute;e"></button>
+            <figcaption>Annual Benefit &amp; Soir&eacute;e</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <!-- GUEST LIST END: section -->
 
     <!-- ===================== CLIPS ===================== -->
     <section class="section section--tight clips" id="clips" aria-labelledby="clips-title">

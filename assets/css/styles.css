@@ -661,3 +661,30 @@ picture{display:contents;}
   #philanthropy .talk__title{font-size:18px;}
   #philanthropy .talk__abs{font-size:14px;line-height:1.45;}
 }
+
+/* GUEST LIST START: styles (delete from START to END to remove) */
+.guest__grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:center;}
+.guest__copy{display:flex;flex-direction:column;align-items:flex-start;gap:22px;}
+.guest__title{font-size:var(--text-display-lg);}
+.guest__lead{margin:0;max-width:44ch;}
+.guest__join{display:flex;flex-direction:column;align-items:flex-start;gap:12px;}
+.guest__note{margin:0;font-size:var(--text-body-sm);color:var(--text-muted);}
+.guest__qr{display:flex;align-items:center;gap:16px;}
+.guest__qr img{width:104px;height:104px;border-radius:var(--radius-sm);}
+.guest__qr p{margin:0;max-width:22ch;font-size:var(--text-body-sm);line-height:1.5;color:var(--text-secondary);}
+.guest__videos{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.guest__video{position:relative;margin:0;}
+.guest__video:nth-child(2){margin-top:44px;}
+.guest__video video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:var(--radius-lg);background:var(--color-surface-sunken);box-shadow:var(--shadow-md);}
+.guest__video figcaption{margin-top:12px;font-size:var(--text-body-sm);color:var(--text-secondary);}
+.guest__toggle{position:absolute;top:12px;right:12px;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.94);cursor:pointer;}
+.guest__toggle::before{content:"";position:absolute;left:17px;top:14px;border-left:13px solid #10141a;border-top:8px solid transparent;border-bottom:8px solid transparent;}
+.guest__toggle.is-playing::before{left:15px;width:5px;height:16px;border:solid #10141a;border-width:0 5px;box-sizing:content-box;}
+.guest__toggle:focus-visible{outline:none;box-shadow:var(--ring-focus);}
+@media (max-width:880px){
+  .guest__grid{grid-template-columns:1fr;}
+  .guest__qr{display:none;}
+  .guest__videos{gap:12px;}
+  .guest__video:nth-child(2){margin-top:0;}
+}
+/* GUEST LIST END: styles */
