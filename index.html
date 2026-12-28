@@ -35,7 +35,7 @@ try{var m=localStorage.getItem('luke-motion');if(!m){m=window.matchMedia&&window
 <meta name="twitter:image" content="https://lukeerickson.com/assets/og/luke-erickson-og.jpg" />
 
 <!-- Preload above-the-fold assets -->
-<link rel="preload" as="image" type="image/avif" imagesrcset="assets/img/luke-erickson-hero-480.avif 480w, assets/img/luke-erickson-hero-720.avif 720w, assets/img/luke-erickson-hero-960.avif 960w" imagesizes="(max-width:880px) 340px, 440px" fetchpriority="high" />
+<link rel="preload" as="image" type="image/avif" imagesrcset="assets/img/luke-erickson-stage-540.avif 540w, assets/img/luke-erickson-stage-810.avif 810w, assets/img/luke-erickson-stage-1080.avif 1080w" imagesizes="(max-width:880px) 118vw, (max-width:1366px) 60vw, 820px" fetchpriority="high" />
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/newsreader-300.woff2" crossorigin />
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/hanken-grotesk-400.woff2" crossorigin />
 <style data-inline-css>
@@ -729,6 +729,41 @@ picture{display:contents;}
   .guest__video:nth-child(2){margin-top:0;}
 }
 /* GUEST LIST END: styles */
+
+/* ---------------- Speaking hero photo (2026-12-28) ----------------
+   luke-erickson-stage-* fades to transparent on every side, so it blends into either theme with no frame. */
+.hero__media--blend{align-self:stretch;max-width:none;min-height:clamp(480px,46vw,640px);}
+.hero__media--blend .hero__photo{position:absolute;right:clamp(-120px,-6vw,-24px);top:50%;width:clamp(600px,60vw,820px);max-width:none;aspect-ratio:1080/1050;transform:translateY(-50%);border-radius:0;box-shadow:none;background:none;pointer-events:none;}
+.hero__media--blend .hero__chip{left:auto;right:260px;bottom:20px;white-space:nowrap;}
+.hero__media--blend .hero__socials{right:-6px;bottom:18px;}
+.hero__media--blend .hero__chip,.hero__media--blend .hero__socials{z-index:1;}
+.hero__copy,.hero__stats{position:relative;z-index:1;}
+@media (max-width:1100px){.hero__media--blend .hero__photo{right:-24px;}}
+@media (max-width:880px){
+  .hero__media--blend{min-height:0;width:auto;margin:-18px calc(-1*clamp(20px,5vw,48px)) 0;}
+  .hero__media--blend picture{display:block;overflow:hidden;}
+  .hero__media--blend .hero__photo{position:static;transform:none;width:118%;margin-left:-18%;}
+  .hero__media--blend .hero__chip{margin:-26px 0 0 clamp(20px,5vw,48px);position:relative;right:auto;bottom:auto;}
+  .hero__media--blend .hero__socials{margin:18px 0 0 clamp(20px,5vw,48px);}
+}
+/* Headshot beside the contact form */
+.contact__photo{display:block;width:100%;max-width:340px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius-lg);box-shadow:var(--shadow-md);background:var(--color-surface-sunken);}
+/* Speaking page: photos from recent stages */
+.stage-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px;}
+.stage-row figure{margin:0;}
+.stage-row img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius-md);background:var(--color-surface-sunken);}
+.stage-row figcaption{margin-top:10px;font-size:var(--text-body-sm);line-height:1.4;color:var(--text-secondary);}
+@media (max-width:560px){.stage-row{grid-template-columns:1fr 1fr;gap:20px 12px;}.stage-row figure:first-child{grid-column:1/-1;}}
+/* Ventura Breeze front page in the wide press card */
+.press__clipping{grid-area:player;align-self:center;display:block;}
+.press__clipping img{display:block;width:100%;height:auto;border-radius:var(--radius-sm);}
+@media (max-width:880px){.press__clipping{margin:0 0 20px;}}
+/* OPENING NIGHT START (remove after January 30, 2027) */
+.opening{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px 40px;margin-top:clamp(36px,5vw,60px);padding:clamp(24px,3vw,36px);border:1px solid var(--color-border-strong);border-radius:var(--radius-lg);background:var(--color-surface);}
+.opening__title{font-size:var(--text-display-md);margin:10px 0 10px;}
+.opening__text{margin:0;max-width:56ch;color:var(--text-secondary);line-height:1.6;}
+.opening__act{display:flex;flex-direction:column;align-items:flex-start;gap:12px;}
+/* OPENING NIGHT END */
 </style>
 
 <link rel="icon" type="image/svg+xml" href="assets/logo/LE-monogram.svg" />
@@ -774,6 +809,13 @@ picture{display:contents;}
     "https://newwestsymphony.org/about/board/"
   ],
   "subjectOf": [
+    {
+      "@type": "NewsArticle",
+      "headline": "Startup Ventura Seeks Local Entrepreneurs",
+      "url": "https://startupventura.com/news-ventura-breeze-front-page",
+      "datePublished": "2026-12-23",
+      "publisher": { "@type": "Organization", "name": "Ventura Breeze", "url": "https://www.venturabreeze.com" }
+    },
     {
       "@type": "NewsArticle",
       "headline": "Luke Erickson and Immanuel Portus Bring Reagan's Story to Life Through a Historic Symphony Under Air Force One",
@@ -991,8 +1033,8 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
               <a class="ds-btn ds-btn--link" href="/about/me/">Read the story <span class="ds-btn__icon"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></a>
             </div>
           </div>
-          <div class="hero__media" id="heroMedia">
-            <picture><source type="image/avif" srcset="assets/img/luke-erickson-hero-480.avif 480w, assets/img/luke-erickson-hero-720.avif 720w, assets/img/luke-erickson-hero-960.avif 960w" sizes="(max-width:880px) 340px, 440px"><source type="image/webp" srcset="assets/img/luke-erickson-hero-480.webp 480w, assets/img/luke-erickson-hero-720.webp 720w, assets/img/luke-erickson-hero-960.webp 960w" sizes="(max-width:880px) 340px, 440px"><img class="hero__photo" src="assets/img/luke-erickson-hero.jpg" width="960" height="1200" alt="Luke Erickson, founder, chairman and executive director of Startup Ventura" fetchpriority="high" /></picture>
+          <div class="hero__media hero__media--blend" id="heroMedia">
+            <picture><source type="image/avif" srcset="assets/img/luke-erickson-stage-540.avif 540w, assets/img/luke-erickson-stage-810.avif 810w, assets/img/luke-erickson-stage-1080.avif 1080w" sizes="(max-width:880px) 118vw, (max-width:1366px) 60vw, 820px"><img class="hero__photo" src="assets/img/luke-erickson-stage-1080.webp" srcset="assets/img/luke-erickson-stage-540.webp 540w, assets/img/luke-erickson-stage-810.webp 810w, assets/img/luke-erickson-stage-1080.webp 1080w" sizes="(max-width:880px) 118vw, (max-width:1366px) 60vw, 820px" width="1080" height="1050" alt="Luke Erickson speaking at the Startup Ventura Annual Benefit in Ventura, microphone in hand" fetchpriority="high" decoding="async" /></picture>
             <div class="ds-card ds-card--glass hero__chip" id="heroChip">
               <span class="hero__chip-dot" aria-hidden="true"></span> Available for advising
             </div>
@@ -1061,6 +1103,21 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
           </figure>
         </div>
       </div>
+      <!-- OPENING NIGHT START (delete to END after January 30, 2027) -->
+      <div class="container">
+        <div class="opening reveal">
+          <div>
+            <span class="ds-eyebrow">Saturday, January 30, 2027 &middot; Thousand Oaks</span>
+            <h3 class="ds-display opening__title">Opening Night</h3>
+            <p class="opening__text">Champagne and sushi, then the best of Tchaikovsky played live by the New West Symphony, and an after party to finish. A private dinner beforehand is optional.</p>
+          </div>
+          <div class="opening__act">
+            <a class="ds-btn ds-btn--primary ds-btn--lg luma-checkout--button" href="https://luma.com/event/evt-OHZXBxqwjDlPkwA" data-luma-action="checkout" data-luma-event-id="evt-OHZXBxqwjDlPkwA" target="_blank" rel="noopener">Request a ticket <span class="ds-btn__icon"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></a>
+            <a class="ds-btn ds-btn--link" href="https://luma.com/kcpii2ro" target="_blank" rel="noopener">See the full evening <span class="ds-btn__icon"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span></a>
+          </div>
+        </div>
+      </div>
+      <!-- OPENING NIGHT END -->
     </section>
     <!-- GUEST LIST END: section -->
 
@@ -1131,6 +1188,16 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
           <span class="ds-eyebrow ds-eyebrow--num"><span class="ds-eyebrow__num" aria-hidden="true">02</span>As featured in</span>
           <div class="press__grid">
             <div class="press__card press__card--wide">
+              <div class="press__outlet">Ventura Breeze &middot; Front page</div>
+              <h2 class="ds-display press__headline"><a class="press__headline-link" href="https://startupventura.com/news-ventura-breeze-front-page" target="_blank" rel="noopener">Startup Ventura Seeks Local&nbsp;Entrepreneurs</a></h2>
+              <a class="press__clipping" href="https://startupventura.com/news-ventura-breeze-front-page" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><picture><source type="image/avif" srcset="assets/img/ventura-breeze-front-page-560.avif 560w, assets/img/ventura-breeze-front-page-1120.avif 1120w" sizes="(max-width:880px) 88vw, 540px"><img src="assets/img/ventura-breeze-front-page-1120.webp" srcset="assets/img/ventura-breeze-front-page-560.webp 560w, assets/img/ventura-breeze-front-page-1120.webp 1120w" sizes="(max-width:880px) 88vw, 540px" width="1320" height="730" alt="" loading="lazy" decoding="async" /></picture></a>
+              <p class="press__quote">&ldquo;Ventura County raises incredible talent, and for too long the best of it has had to leave to build something big.&rdquo;</p>
+              <div class="press__meta">
+                <a class="ds-btn ds-btn--link" href="https://startupventura.com/news-ventura-breeze-front-page" target="_blank" rel="noopener">Read the story <span class="ds-btn__icon"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></span></a>
+                <span class="press__date">December 23, 2026 issue</span>
+              </div>
+            </div>
+            <div class="press__card press__card--wide">
               <div class="press__outlet">Pacific Coast Business Times</div>
               <h2 class="ds-display press__headline"><a class="press__headline-link" href="https://www.pacbiztimes.com/2026/10/02/ventura-pushes-the-accelerator-pedal/" target="_blank" rel="noopener">Ventura pushes the accelerator&nbsp;pedal</a></h2>
               <blockquote class="press__pull"><p>&ldquo;I thought this was going to be my 10-year passion project for the county&hellip;&rdquo;</p><cite>Luke Erickson, to the Business Times</cite></blockquote>
@@ -1141,11 +1208,10 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
               </div>
             </div>
             <div class="press__card">
-              <div class="press__outlet">Associated Press &middot; Business Insider &middot; Yahoo Finance</div>
+              <div class="press__outlet">Associated Press &middot; Yahoo Finance</div>
               <h2 class="ds-display press__headline"><a class="press__headline-link" href="https://finance.yahoo.com/small-business/articles/luke-erickson-launches-startup-ventura-150200274.html" target="_blank" rel="noopener">Luke Erickson Launches Startup Ventura to Build a New Home for Technology Founders in Ventura County</a></h2>
               <div class="seen-row seen-row--card">
                 <a href="https://apnews.com/press-release/newsfile/press-release-f1fffb2846b7a7819267099a10e61783" target="_blank" rel="noopener" aria-label="Read on the Associated Press"><img src="assets/img/logos/press-ap.png" alt="Associated Press" width="179" height="160" loading="lazy" decoding="async" /></a>
-                <a href="https://markets.businessinsider.com/news/stocks/luke-erickson-launches-startup-ventura-to-build-a-new-home-for-technology-founders-in-ventura-county-1036508014" target="_blank" rel="noopener" aria-label="Read on Business Insider"><img src="assets/img/logos/press-business-insider.png" alt="Business Insider" width="444" height="160" loading="lazy" decoding="async" /></a>
                 <a href="https://finance.yahoo.com/small-business/articles/luke-erickson-launches-startup-ventura-150200274.html" target="_blank" rel="noopener" aria-label="Read on Yahoo Finance"><img src="assets/img/logos/press-yahoo-finance.png" alt="Yahoo Finance" width="400" height="160" loading="lazy" decoding="async" /></a>
               </div>
               <div class="press__meta">
@@ -1189,7 +1255,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
             <span class="ds-eyebrow ds-eyebrow--num"><span class="ds-eyebrow__num" aria-hidden="true">03</span>How this started</span>
             <h2 class="ds-display" style="font-size:var(--text-display-md);max-width:16ch">It started at Aloha Steakhouse.</h2>
             <div class="ds-prose" style="max-width:54ch">
-              <p>After my exit, I joined Rotary and got paired with the deputy mayor, Doug Halter, as my mentor. We sat down at Aloha Steakhouse and talked about business. When I told him about my background in tech, he said it reminded him of the incubator that used to be at City Hall.</p>
+              <p>After my exit, I joined Rotary and got paired with Doug Halter, then deputy mayor and now mayor, as my mentor. We sat down at Aloha Steakhouse and talked about business. When I told him about my background in tech, he said it reminded him of the incubator that used to be at City Hall.</p>
               <p>I had never heard of it. It had gone away about a decade earlier. I asked if any successes came out of it, and he said The Trade Desk. In the venture world, you dream of having that.</p>
               <p>I asked if there was any motivation to bring it back. He told me it was number two on the city&rsquo;s strategic plan. I asked what had happened with it, and the answer was nothing. Government only has so much bandwidth, so I set out to do it and partner with the city.</p>
               <p><a class="ds-link" href="https://startupventura.com/lukeerickson" target="_blank" rel="noopener">Startup Ventura</a> came together faster than I was ready for, especially the people who joined our board. Our first cohort launches in the first quarter of 2027 and runs 12 weeks.</p>
@@ -1357,6 +1423,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
           </div>
 
           <aside class="contact__aside">
+            <picture><source type="image/avif" srcset="assets/img/luke-erickson-hero-480.avif 480w, assets/img/luke-erickson-hero-720.avif 720w, assets/img/luke-erickson-hero-960.avif 960w" sizes="340px"><source type="image/webp" srcset="assets/img/luke-erickson-hero-480.webp 480w, assets/img/luke-erickson-hero-720.webp 720w, assets/img/luke-erickson-hero-960.webp 960w" sizes="340px"><img class="contact__photo" src="assets/img/luke-erickson-hero.jpg" width="960" height="1200" alt="Luke Erickson" loading="lazy" decoding="async" /></picture>
             <div class="ds-card contact__card">
               <a class="contact__line ds-link" href="mailto:lukeericksonwork@gmail.com" style="border:0">
                 <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
@@ -1428,5 +1495,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
 </div><!-- /.ds-sky -->
 
 <script src="assets/js/main.js" defer></script>
+<!-- Opening Night ticket popup; remove with the OPENING NIGHT block. Without it the button still opens the Luma page. -->
+<script id="luma-checkout" src="https://embed.lu.ma/checkout-button.js" defer></script>
 </body>
 </html>

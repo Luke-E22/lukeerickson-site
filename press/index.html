@@ -726,6 +726,41 @@ picture{display:contents;}
   .guest__video:nth-child(2){margin-top:0;}
 }
 /* GUEST LIST END: styles */
+
+/* ---------------- Speaking hero photo (2026-12-28) ----------------
+   luke-erickson-stage-* fades to transparent on every side, so it blends into either theme with no frame. */
+.hero__media--blend{align-self:stretch;max-width:none;min-height:clamp(480px,46vw,640px);}
+.hero__media--blend .hero__photo{position:absolute;right:clamp(-120px,-6vw,-24px);top:50%;width:clamp(600px,60vw,820px);max-width:none;aspect-ratio:1080/1050;transform:translateY(-50%);border-radius:0;box-shadow:none;background:none;pointer-events:none;}
+.hero__media--blend .hero__chip{left:auto;right:260px;bottom:20px;white-space:nowrap;}
+.hero__media--blend .hero__socials{right:-6px;bottom:18px;}
+.hero__media--blend .hero__chip,.hero__media--blend .hero__socials{z-index:1;}
+.hero__copy,.hero__stats{position:relative;z-index:1;}
+@media (max-width:1100px){.hero__media--blend .hero__photo{right:-24px;}}
+@media (max-width:880px){
+  .hero__media--blend{min-height:0;width:auto;margin:-18px calc(-1*clamp(20px,5vw,48px)) 0;}
+  .hero__media--blend picture{display:block;overflow:hidden;}
+  .hero__media--blend .hero__photo{position:static;transform:none;width:118%;margin-left:-18%;}
+  .hero__media--blend .hero__chip{margin:-26px 0 0 clamp(20px,5vw,48px);position:relative;right:auto;bottom:auto;}
+  .hero__media--blend .hero__socials{margin:18px 0 0 clamp(20px,5vw,48px);}
+}
+/* Headshot beside the contact form */
+.contact__photo{display:block;width:100%;max-width:340px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius-lg);box-shadow:var(--shadow-md);background:var(--color-surface-sunken);}
+/* Speaking page: photos from recent stages */
+.stage-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px;}
+.stage-row figure{margin:0;}
+.stage-row img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius-md);background:var(--color-surface-sunken);}
+.stage-row figcaption{margin-top:10px;font-size:var(--text-body-sm);line-height:1.4;color:var(--text-secondary);}
+@media (max-width:560px){.stage-row{grid-template-columns:1fr 1fr;gap:20px 12px;}.stage-row figure:first-child{grid-column:1/-1;}}
+/* Ventura Breeze front page in the wide press card */
+.press__clipping{grid-area:player;align-self:center;display:block;}
+.press__clipping img{display:block;width:100%;height:auto;border-radius:var(--radius-sm);}
+@media (max-width:880px){.press__clipping{margin:0 0 20px;}}
+/* OPENING NIGHT START (remove after January 30, 2027) */
+.opening{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px 40px;margin-top:clamp(36px,5vw,60px);padding:clamp(24px,3vw,36px);border:1px solid var(--color-border-strong);border-radius:var(--radius-lg);background:var(--color-surface);}
+.opening__title{font-size:var(--text-display-md);margin:10px 0 10px;}
+.opening__text{margin:0;max-width:56ch;color:var(--text-secondary);line-height:1.6;}
+.opening__act{display:flex;flex-direction:column;align-items:flex-start;gap:12px;}
+/* OPENING NIGHT END */
 </style>
 
 <!-- Google Analytics (GA4) -->
@@ -880,6 +915,7 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
 
         <h2 class="ds-display" style="font-size:var(--text-display-md);margin:52px 0 18px">Recent coverage</h2>
         <ul class="coverage">
+          <li><a class="ds-link" href="https://startupventura.com/news-ventura-breeze-front-page" target="_blank" rel="noopener">Ventura Breeze, front page: &ldquo;Startup Ventura Seeks Local Entrepreneurs&rdquo;</a> <span class="coverage__meta">December 2026</span></li>
           <li><a class="ds-link" href="https://www.youtube.com/watch?v=du8KrOPdTkY" target="_blank" rel="noopener">Conejo Valley Visionaries (podcast): &ldquo;How to Raise Money for Your Business (What Investors Really Want)&rdquo;</a> <span class="coverage__meta">October 2026</span></li>
           <li><a class="ds-link" href="https://www.pacbiztimes.com/2026/10/02/ventura-pushes-the-accelerator-pedal/" target="_blank" rel="noopener">Pacific Coast Business Times: &ldquo;Ventura pushes the accelerator pedal&rdquo;</a> <span class="coverage__meta">By Jorge Mercado &middot; October 2026</span></li>
           <li><a class="ds-link" href="https://ourventura.com/startup-ventura-connecting-early-stage-founders-with-mentors-and-funding/" target="_blank" rel="noopener">Our Ventura TV (Ventura cable channel 6): &ldquo;Startup Ventura: Connecting Early-Stage Founders with Mentors and Funding&rdquo;</a> <span class="coverage__meta">Interview with George Alger &middot; September 2026</span></li>
@@ -890,10 +926,9 @@ if(document.readyState==='complete'){setTimeout(go,1200);}else{window.addEventLi
         </ul>
 
         <h2 class="ds-display" style="font-size:var(--text-display-md);margin:52px 0 8px">As seen in</h2>
-        <p class="ds-prose" style="max-width:58ch;margin-bottom:20px">The Startup Ventura launch announcement was carried by <strong>310 outlets</strong>, including the Associated Press, Business Insider, The Globe and Mail, the National Post, the Financial Post, and the Los Angeles Daily News.</p>
+        <p class="ds-prose" style="max-width:58ch;margin-bottom:20px">The Startup Ventura launch announcement was carried by <strong>310 outlets</strong>, including the Associated Press, The Globe and Mail, the National Post, the Financial Post, and the Los Angeles Daily News.</p>
         <div class="seen-row">
           <a href="https://apnews.com/press-release/newsfile/press-release-f1fffb2846b7a7819267099a10e61783" target="_blank" rel="noopener" aria-label="Read the Associated Press pickup"><img src="/assets/img/logos/press-ap.png" alt="Associated Press" width="179" height="160" loading="lazy" decoding="async" /></a>
-          <a href="https://markets.businessinsider.com/news/stocks/luke-erickson-launches-startup-ventura-to-build-a-new-home-for-technology-founders-in-ventura-county-1036508014" target="_blank" rel="noopener" aria-label="Read the Business Insider pickup"><img src="/assets/img/logos/press-business-insider.png" alt="Business Insider" width="444" height="160" loading="lazy" decoding="async" /></a>
           <a href="https://finance.yahoo.com/small-business/articles/luke-erickson-launches-startup-ventura-150200274.html" target="_blank" rel="noopener" aria-label="Read the Yahoo Finance article"><img src="/assets/img/logos/press-yahoo-finance.png" alt="Yahoo Finance" width="400" height="160" loading="lazy" decoding="async" /></a>
         </div>
 
